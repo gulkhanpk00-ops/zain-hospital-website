@@ -1,0 +1,430 @@
+{
+  "hospitalMeta": {
+    "name": "Zain General And Surgical Hospital Battagram",
+    "shortName": "ZGSH Battagram",
+    "whatsappNumber": "923329094718",
+    "phone": "0332-9094718",
+    "emergencyPhone": "0332-9094718",
+    "email": "",
+    "address": {
+      "en": "Near Tablighi Markaz Battagram",
+      "ur": "نزد تبلیغی مرکز، بٹگرام"
+    },
+    "location": {
+      "en": "Battagram, Khyber Pakhtunkhwa",
+      "ur": "بٹگرام، خیبر پختونخوا"
+    },
+    "tagline": {
+      "en": "General medicine, surgical care, diagnostics, and urgent patient support.",
+      "ur": "جنرل میڈیسن، سرجیکل کیئر، ڈائگناسٹکس اور فوری مریض سپورٹ۔"
+    },
+    "hours": {
+      "en": "Open daily. Emergency support available around the clock.",
+      "ur": "روزانہ کھلا۔ ہنگامی مدد چوبیس گھنٹے دستیاب۔"
+    },
+    "mapEmbed": "https://www.google.com/maps?q=Near%20Tablighi%20Markaz%20Battagram&output=embed",
+    "socialLinks": {
+      "facebook": "",
+      "instagram": "",
+      "linkedin": ""
+    }
+  },
+  "departments": [
+    {
+      "slug": "cardiology",
+      "iconName": "HeartPulse",
+      "image": "https://images.unsplash.com/photo-1579684385127-1ef15d508118?auto=format&fit=crop&w=1200&q=80",
+      "title": {
+        "en": "Cardiology",
+        "ur": "امراض قلب"
+      },
+      "summary": {
+        "en": "Round-the-clock cardiac care with imaging, intervention, and rehabilitation under one roof.",
+        "ur": "دل کے مریضوں کے لیے چوبیس گھنٹے نگہداشت، امیجنگ، انٹروینشن اور بحالی کی خدمات ایک ہی جگہ۔"
+      },
+      "detail": {
+        "en": "Our cardiology unit combines rapid emergency triage, advanced diagnostics, cath-lab capability, and long-term heart wellness programs for preventive and interventional care.",
+        "ur": "ہمارا کارڈیالوجی یونٹ فوری ایمرجنسی سہولت، جدید تشخیصی نظام، کیتھ لیب اور طویل مدتی دل کی صحت کے پروگرام فراہم کرتا ہے۔"
+      },
+      "highlights": {
+        "en": [
+          "24/7 chest pain response",
+          "Echo, stress test, and angiography",
+          "Cardiac rehabilitation clinic"
+        ],
+        "ur": [
+          "24/7 چیسٹ پین رسپانس",
+          "ایکو، اسٹریس ٹیسٹ اور اینجیوگرافی",
+          "کارڈیک بحالی کلینک"
+        ]
+      }
+    },
+    {
+      "slug": "neurology",
+      "iconName": "Brain",
+      "image": "https://images.unsplash.com/photo-1559757148-5c350d0d3c56?auto=format&fit=crop&w=1200&q=80",
+      "title": {
+        "en": "Neurology",
+        "ur": "نیورولوجی"
+      },
+      "summary": {
+        "en": "Comprehensive brain and spine care for stroke, epilepsy, headaches, and neuro-rehabilitation.",
+        "ur": "فالج، مرگی، سر درد اور نیورو ری ہیبلیٹیشن کے لیے دماغ اور ریڑھ کی ہڈی کی مکمل نگہداشت۔"
+      },
+      "detail": {
+        "en": "Zain Hospital offers specialist-led evaluation for acute and chronic neurological conditions with dedicated imaging access, inpatient monitoring, and rehabilitation planning.",
+        "ur": "زین ہسپتال میں شدید اور دائمی اعصابی بیماریوں کے لیے ماہرین کی رہنمائی میں تشخیص، امیجنگ سہولت، مانیٹرنگ اور بحالی کی منصوبہ بندی موجود ہے۔"
+      },
+      "highlights": {
+        "en": [
+          "Stroke fast-track",
+          "EEG and neurodiagnostics",
+          "Long-term rehabilitation plans"
+        ],
+        "ur": [
+          "اسٹروک فاسٹ ٹریک",
+          "EEG اور نیورو ڈائگناسٹکس",
+          "طویل مدتی بحالی کے منصوبے"
+        ]
+      }
+    },
+    {
+      "slug": "emergency",
+      "iconName": "Ambulance",
+      "image": "https://images.unsplash.com/photo-1584515933487-779824d29309?auto=format&fit=crop&w=1200&q=80",
+      "title": {
+        "en": "Emergency & Trauma",
+        "ur": "ایمرجنسی اور ٹراما"
+      },
+      "summary": {
+        "en": "High-acuity emergency care with rapid triage, trauma stabilization, and intensive coordination.",
+        "ur": "تیز رفتار ٹرائیج، ٹراما اسٹیبلائزیشن اور مربوط نگہداشت کے ساتھ ہنگامی خدمات۔"
+      },
+      "detail": {
+        "en": "Our emergency team is prepared for critical illness, trauma, cardiac events, and urgent pediatric cases with 24/7 physician coverage and direct ICU escalation.",
+        "ur": "ہماری ایمرجنسی ٹیم شدید بیماری، ٹراما، دل کے دورے اور فوری بچوں کے کیسز کے لیے 24/7 ڈاکٹرز کی دستیابی اور ICU اسکیلیشن فراہم کرتی ہے۔"
+      },
+      "highlights": {
+        "en": [
+          "Dedicated trauma bays",
+          "Critical care escalation",
+          "Ambulance dispatch coordination"
+        ],
+        "ur": [
+          "الگ ٹراما بے",
+          "کریٹیکل کیئر اسکیلیشن",
+          "ایمبولینس ڈسپیچ کوآرڈینیشن"
+        ]
+      }
+    },
+    {
+      "slug": "diagnostics",
+      "iconName": "Microscope",
+      "image": "https://images.unsplash.com/photo-1579154204601-01588f351e67?auto=format&fit=crop&w=1200&q=80",
+      "title": {
+        "en": "Diagnostics",
+        "ur": "تشخیصی خدمات"
+      },
+      "summary": {
+        "en": "Precision imaging and laboratory services to support fast, confident clinical decisions.",
+        "ur": "درست امیجنگ اور لیبارٹری خدمات تاکہ ڈاکٹر فوری اور پراعتماد فیصلے کر سکیں۔"
+      },
+      "detail": {
+        "en": "Advanced radiology, pathology, and screening services support outpatient and inpatient care with quick turnaround and quality-controlled reporting.",
+        "ur": "جدید ریڈیالوجی، پیتھالوجی اور اسکریننگ سروسز تیز رفتار رپورٹنگ اور معیار پر مبنی نتائج فراہم کرتی ہیں۔"
+      },
+      "highlights": {
+        "en": [
+          "MRI, CT, ultrasound, and X-ray",
+          "Accredited lab workflows",
+          "Same-day reporting for priority cases"
+        ],
+        "ur": [
+          "MRI، CT، الٹراساؤنڈ اور ایکس رے",
+          "اکریڈیٹڈ لیب ورک فلو",
+          "اہم کیسز کے لیے اسی دن رپورٹنگ"
+        ]
+      }
+    },
+    {
+      "slug": "critical-care",
+      "iconName": "Activity",
+      "image": "https://images.unsplash.com/photo-1516549655169-df83a0774514?auto=format&fit=crop&w=1200&q=80",
+      "title": {
+        "en": "Critical Care",
+        "ur": "کریٹیکل کیئر"
+      },
+      "summary": {
+        "en": "ICU-level monitoring with multidisciplinary support for unstable or high-risk patients.",
+        "ur": "غیر مستحکم یا زیادہ خطرے والے مریضوں کے لیے ICU سطح کی مانیٹرنگ اور کثیر شعبہ جاتی تعاون۔"
+      },
+      "detail": {
+        "en": "The ICU combines specialist oversight, infection control, ventilator support, and step-down planning to manage medically complex admissions safely.",
+        "ur": "ICU میں ماہرین کی نگرانی، انفیکشن کنٹرول، وینٹی لیٹر سپورٹ اور اسٹیپ ڈاؤن پلاننگ موجود ہے تاکہ پیچیدہ مریضوں کی محفوظ نگہداشت ہو۔"
+      },
+      "highlights": {
+        "en": [
+          "Specialist intensivist support",
+          "Ventilator-ready ICU suites",
+          "Family communication protocols"
+        ],
+        "ur": [
+          "اسپیشلسٹ انٹینسوِسٹ سپورٹ",
+          "وینٹی لیٹر کے لیے تیار ICU سوئٹس",
+          "فیملی کمیونیکیشن پروٹوکول"
+        ]
+      }
+    },
+    {
+      "slug": "preventive-care",
+      "iconName": "ShieldCheck",
+      "image": "https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=1200&q=80",
+      "title": {
+        "en": "Preventive Care",
+        "ur": "احتیاطی نگہداشت"
+      },
+      "summary": {
+        "en": "Executive checkups, vaccination pathways, and chronic disease screening programs.",
+        "ur": "ایگزیکٹو چیک اپ، ویکسینیشن پروگرام اور دائمی بیماریوں کی اسکریننگ۔"
+      },
+      "detail": {
+        "en": "Designed for early detection and long-term health planning, our preventive programs connect diagnostics, specialists, and wellness counseling in one journey.",
+        "ur": "ابتدائی تشخیص اور طویل مدتی صحت کی منصوبہ بندی کے لیے ہمارے پروگرام تشخیص، ماہرین اور ویلنس کونسلنگ کو ایک سفر میں جوڑتے ہیں۔"
+      },
+      "highlights": {
+        "en": [
+          "Corporate and executive checkups",
+          "Vaccination scheduling",
+          "Lifestyle counseling"
+        ],
+        "ur": [
+          "کارپوریٹ اور ایگزیکٹو چیک اپ",
+          "ویکسینیشن شیڈولنگ",
+          "لائف اسٹائل کونسلنگ"
+        ]
+      }
+    }
+  ],
+  "doctors": [
+    {
+      "slug": "dr-ayesha-khan",
+      "name": "Dr. Ayesha Khan",
+      "title": {
+        "en": "Consultant Cardiologist",
+        "ur": "کنسلٹنٹ کارڈیالوجسٹ"
+      },
+      "departmentSlug": "cardiology",
+      "image": "https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?auto=format&fit=crop&w=900&q=80",
+      "languages": [
+        "English",
+        "Urdu",
+        "Punjabi"
+      ],
+      "experience": "14+ years",
+      "expertise": {
+        "en": [
+          "Interventional cardiology",
+          "Heart failure management",
+          "Women's cardiac health"
+        ],
+        "ur": [
+          "انٹروینشنل کارڈیالوجی",
+          "ہارٹ فیلئر مینجمنٹ",
+          "خواتین کی قلبی صحت"
+        ]
+      },
+      "biography": {
+        "en": "Dr. Khan leads patient-centered cardiac care with a focus on rapid diagnostics, minimally invasive procedures, and long-term prevention planning.",
+        "ur": "ڈاکٹر خان مریض مرکوز دل کی نگہداشت فراہم کرتی ہیں جس میں فوری تشخیص، کم سے کم مداخلت اور طویل مدتی احتیاطی منصوبہ بندی شامل ہے۔"
+      }
+    },
+    {
+      "slug": "dr-faraz-ahmed",
+      "name": "Dr. Faraz Ahmed",
+      "title": {
+        "en": "Consultant Neurologist",
+        "ur": "کنسلٹنٹ نیورولوجسٹ"
+      },
+      "departmentSlug": "neurology",
+      "image": "https://images.unsplash.com/photo-1537368910025-700350fe46c7?auto=format&fit=crop&w=900&q=80",
+      "languages": [
+        "English",
+        "Urdu"
+      ],
+      "experience": "12+ years",
+      "expertise": {
+        "en": [
+          "Stroke response",
+          "Epilepsy care",
+          "Headache and migraine clinics"
+        ],
+        "ur": [
+          "اسٹروک رسپانس",
+          "مرگی کی نگہداشت",
+          "سر درد اور مائگرین کلینکس"
+        ]
+      },
+      "biography": {
+        "en": "Dr. Ahmed specializes in fast neurological assessment and long-term management plans for patients recovering from acute and chronic conditions.",
+        "ur": "ڈاکٹر احمد فوری اعصابی تشخیص اور شدید و دائمی بیماریوں کے بعد طویل مدتی نگہداشت میں مہارت رکھتے ہیں۔"
+      }
+    },
+    {
+      "slug": "dr-sana-rahim",
+      "name": "Dr. Sana Rahim",
+      "title": {
+        "en": "Emergency Medicine Specialist",
+        "ur": "ایمرجنسی میڈیسن اسپیشلسٹ"
+      },
+      "departmentSlug": "emergency",
+      "image": "https://images.unsplash.com/photo-1594824475317-d2bba4ea3cc4?auto=format&fit=crop&w=900&q=80",
+      "languages": [
+        "English",
+        "Urdu",
+        "Arabic"
+      ],
+      "experience": "10+ years",
+      "expertise": {
+        "en": [
+          "Trauma stabilization",
+          "Critical triage",
+          "Acute medical response"
+        ],
+        "ur": [
+          "ٹراما اسٹیبلائزیشن",
+          "کریٹیکل ٹرائیج",
+          "فوری میڈیکل رسپانس"
+        ]
+      },
+      "biography": {
+        "en": "Dr. Rahim coordinates rapid emergency care pathways, helping patients move quickly from triage to definitive treatment.",
+        "ur": "ڈاکٹر رحیم فوری ایمرجنسی کیئر راستوں کو مربوط کرتی ہیں تاکہ مریض ٹرائیج سے علاج تک تیزی سے پہنچ سکیں۔"
+      }
+    },
+    {
+      "slug": "dr-hamza-malik",
+      "name": "Dr. Hamza Malik",
+      "title": {
+        "en": "Consultant Intensivist",
+        "ur": "کنسلٹنٹ انٹینسوِسٹ"
+      },
+      "departmentSlug": "critical-care",
+      "image": "https://images.unsplash.com/photo-1582750433449-648ed127bb54?auto=format&fit=crop&w=900&q=80",
+      "languages": [
+        "English",
+        "Urdu"
+      ],
+      "experience": "16+ years",
+      "expertise": {
+        "en": [
+          "ICU medicine",
+          "Ventilator management",
+          "Complex family counseling"
+        ],
+        "ur": [
+          "ICU میڈیسن",
+          "وینٹی لیٹر مینجمنٹ",
+          "پیچیدہ فیملی کونسلنگ"
+        ]
+      },
+      "biography": {
+        "en": "Dr. Malik oversees high-risk admissions in the intensive care unit with a strong focus on coordinated, evidence-led treatment.",
+        "ur": "ڈاکٹر ملک انتہائی نگہداشت یونٹ میں زیادہ خطرے والے مریضوں کی مربوط اور شواہد پر مبنی نگہداشت کرتے ہیں۔"
+      }
+    }
+  ],
+  "services": [
+    {
+      "slug": "inpatient-care",
+      "title": {
+        "en": "Inpatient Care",
+        "ur": "ان پیشنٹ کیئر"
+      },
+      "summary": {
+        "en": "Private rooms, nursing supervision, consultant rounds, and family-centered inpatient support.",
+        "ur": "پرائیویٹ رومز، نرسنگ نگرانی، کنسلٹنٹ راؤنڈز اور فیملی مرکوز ان پیشنٹ سپورٹ۔"
+      },
+      "points": {
+        "en": [
+          "Single and deluxe rooms",
+          "Medication administration safety",
+          "Discharge coordination"
+        ],
+        "ur": [
+          "سنگل اور ڈیلکس رومز",
+          "دواؤں کی محفوظ فراہمی",
+          "ڈسچارج کوآرڈینیشن"
+        ]
+      }
+    },
+    {
+      "slug": "surgical-services",
+      "title": {
+        "en": "Surgical Services",
+        "ur": "سرجیکل سروسز"
+      },
+      "summary": {
+        "en": "Elective and emergency procedures supported by anesthesia, sterile OT suites, and recovery monitoring.",
+        "ur": "الیکٹو اور ایمرجنسی پروسیجرز، اینستھیزیا، اسٹرائل آپریشن تھیٹرز اور ریکوری مانیٹرنگ کے ساتھ۔"
+      },
+      "points": {
+        "en": [
+          "Pre-op assessments",
+          "Post-op pain protocols",
+          "Same-day surgery pathways"
+        ],
+        "ur": [
+          "پری آپ اسیسمنٹ",
+          "پوسٹ آپ درد کنٹرول پروٹوکول",
+          "سیم ڈے سرجری راستے"
+        ]
+      }
+    },
+    {
+      "slug": "executive-checkups",
+      "title": {
+        "en": "Executive Checkups",
+        "ur": "ایگزیکٹو چیک اپ"
+      },
+      "summary": {
+        "en": "Preventive health packages designed for individuals, families, and corporate teams.",
+        "ur": "افراد، خاندانوں اور کارپوریٹ ٹیموں کے لیے احتیاطی صحت پیکجز۔"
+      },
+      "points": {
+        "en": [
+          "Same-day specialist review",
+          "Custom package planning",
+          "Digital summary reports"
+        ],
+        "ur": [
+          "اسی دن اسپیشلسٹ ریویو",
+          "کسٹم پیکج پلاننگ",
+          "ڈیجیٹل سمری رپورٹس"
+        ]
+      }
+    },
+    {
+      "slug": "international-patients",
+      "title": {
+        "en": "International Patients",
+        "ur": "بین الاقوامی مریض"
+      },
+      "summary": {
+        "en": "Travel guidance, remote coordination, and multilingual assistance for cross-border care.",
+        "ur": "سفر رہنمائی، ریموٹ کوآرڈینیشن اور سرحد پار نگہداشت کے لیے کثیر لسانی مدد۔"
+      },
+      "points": {
+        "en": [
+          "Visa support letters",
+          "Airport pickup coordination",
+          "Dedicated relationship desk"
+        ],
+        "ur": [
+          "ویزا سپورٹ لیٹر",
+          "ایئرپورٹ پک اپ کوآرڈینیشن",
+          "ریلیشن شپ ڈیسک"
+        ]
+      }
+    }
+  ]
+}

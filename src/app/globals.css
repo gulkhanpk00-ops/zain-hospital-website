@@ -1,0 +1,171 @@
+@import "tailwindcss";
+
+:root {
+  --background: #edf4f8;
+  --foreground: #0d2035;
+  --surface: #ffffff;
+  --surface-soft: #e8f1f6;
+  --muted: #5d7082;
+  --line: rgba(13, 32, 53, 0.1);
+  --brand: #0ea5a6;
+  --brand-dark: #0c4962;
+  --highlight: #1182a0;
+  --accent: #f2c66d;
+  --font-sans: var(--font-geist-sans);
+  --font-arabic: var(--font-noto-sans-arabic);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-sans);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at top, rgba(14, 165, 166, 0.12), transparent 34%),
+    linear-gradient(180deg, #f8fbfd 0%, #ecf3f7 46%, #f6f9fc 100%);
+  color: var(--foreground);
+  font-family: var(--font-sans), Arial, Helvetica, sans-serif;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+.font-arabic {
+  font-family: var(--font-arabic), Arial, Helvetica, sans-serif;
+}
+
+.site-shell {
+  min-height: 100vh;
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.72) 0%, rgba(241, 247, 251, 0.92) 45%, #f7fafc 100%);
+}
+
+.section-padding {
+  padding-inline: 1.5rem;
+}
+
+.container-width {
+  margin-inline: auto;
+  width: min(1180px, 100%);
+}
+
+.grid-auto {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  background: rgba(7, 26, 43, 0.28);
+  padding: 0.5rem 0.9rem;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0;
+  color: white;
+}
+
+.surface-card {
+  border: 1px solid var(--line);
+  background: rgba(255, 255, 255, 0.92);
+  box-shadow: 0 24px 70px rgba(20, 46, 67, 0.07);
+  backdrop-filter: blur(12px);
+}
+
+.brand-panel {
+  position: relative;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background:
+    linear-gradient(135deg, rgba(9, 43, 75, 0.96), rgba(10, 80, 96, 0.92) 54%, rgba(11, 124, 146, 0.9) 100%);
+  box-shadow: 0 28px 80px rgba(7, 25, 47, 0.22);
+}
+
+.brand-panel::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(circle at top right, rgba(255, 255, 255, 0.18), transparent 34%),
+    linear-gradient(120deg, rgba(255, 255, 255, 0.04), transparent 40%);
+  pointer-events: none;
+}
+
+.rich-text {
+  color: var(--muted);
+  line-height: 1.8;
+}
+
+.rich-text p {
+  margin: 0;
+}
+
+.chip {
+  border: 1px solid rgba(15, 156, 166, 0.18);
+  background: rgba(15, 156, 166, 0.08);
+  color: #0c5b6a;
+}
+
+.input-base {
+  width: 100%;
+  border-radius: 8px;
+  border: 1px solid rgba(16, 32, 51, 0.12);
+  background: rgba(255, 255, 255, 0.96);
+  padding: 0.9rem 1rem;
+  color: var(--foreground);
+  outline: none;
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.input-base:focus {
+  border-color: rgba(15, 156, 166, 0.55);
+  box-shadow: 0 0 0 4px rgba(15, 156, 166, 0.14);
+}
+
+.hero-overlay {
+  background:
+    linear-gradient(92deg, rgba(6, 22, 41, 0.9) 0%, rgba(8, 38, 64, 0.74) 44%, rgba(7, 62, 81, 0.34) 100%),
+    linear-gradient(180deg, rgba(8, 20, 39, 0.24), rgba(8, 20, 39, 0.5));
+}
+
+.subtle-grid {
+  background-image:
+    linear-gradient(rgba(12, 73, 98, 0.08) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(12, 73, 98, 0.08) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+@media (max-width: 767px) {
+  .section-padding {
+    padding-inline: 1rem;
+  }
+}
