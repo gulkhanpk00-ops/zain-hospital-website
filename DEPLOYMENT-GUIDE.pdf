@@ -1,0 +1,1319 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+2 0 obj
+<< /Length 1600 >>
+stream
+BT
+/F1 11 Tf
+54 738 Td
+(ZAIN HOSPITAL WEBSITE DEPLOYMENT GUIDE) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(This guide shows how to take Zain General And Surgical Hospital Battagram from the local) Tj
+0 -15 Td
+(folder on your computer to a live public website.) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(Project folder:) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(    E:\\Zain Hospital Website) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(This project is a Next.js website with:) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(- English and Urdu pages) Tj
+0 -15 Td
+(- appointment and contact forms) Tj
+0 -15 Td
+(- WhatsApp click-to-chat support) Tj
+0 -15 Td
+(- a local admin panel for editing hospital content) Tj
+0 -15 Td
+(- GitHub + Vercel deployment workflow) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(1. WHAT YOU NEED BEFORE DEPLOYMENT) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(Prepare these first:) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(1. A GitHub account) Tj
+0 -15 Td
+(2. A Vercel account) Tj
+0 -15 Td
+(3. Node.js installed) Tj
+0 -15 Td
+(4. Internet access) Tj
+0 -15 Td
+(5. Access to the project folder:) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(    E:\\Zain Hospital Website) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(Recommended:) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(- sign in to Vercel with GitHub so importing the repository is easier) Tj
+0 -15 Td
+(- keep a secure password ready for ADMIN_PASSWORD) Tj
+0 -15 Td
+(- decide whether you want to use the free Vercel domain first or your own custom domain) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(2. WHAT IS ALREADY READY IN THIS PROJECT) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(The website already includes:) Tj
+ET
+endstream
+endobj
+3 0 obj
+<< /Length 1271 >>
+stream
+BT
+/F1 11 Tf
+54 738 Td
+() Tj
+0 -15 Td
+(- production-ready Next.js app structure) Tj
+0 -15 Td
+(- sitemap and robots generation) Tj
+0 -15 Td
+(- admin editing panel) Tj
+0 -15 Td
+(- deployment documentation) Tj
+0 -15 Td
+(- environment variable template in .env.example) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(Before deployment, confirm the hospital content is correct:) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(- hospital name) Tj
+0 -15 Td
+(- phone number) Tj
+0 -15 Td
+(- WhatsApp number) Tj
+0 -15 Td
+(- address) Tj
+0 -15 Td
+(- doctors) Tj
+0 -15 Td
+(- departments) Tj
+0 -15 Td
+(- services) Tj
+0 -15 Td
+(- Urdu text) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(3. STEP 1: TEST THE WEBSITE LOCALLY) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(Open PowerShell and move into the project folder:) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(    cd "E:\\Zain Hospital Website") Tj
+0 -15 Td
+() Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(Install packages:) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(    npm install) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(Start the local development server:) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(    npm run dev) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(Open the website in your browser:) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(    http://localhost:3000) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+() Tj
+ET
+endstream
+endobj
+4 0 obj
+<< /Length 1477 >>
+stream
+BT
+/F1 11 Tf
+54 738 Td
+(Also check:) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(- http://localhost:3000/en) Tj
+0 -15 Td
+(- http://localhost:3000/ur) Tj
+0 -15 Td
+(- http://localhost:3000/admin) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(What to verify before going further:) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(1. Homepage opens correctly) Tj
+0 -15 Td
+(2. English and Urdu pages load) Tj
+0 -15 Td
+(3. Doctors and departments look correct) Tj
+0 -15 Td
+(4. Contact page opens) Tj
+0 -15 Td
+(5. Appointment page opens) Tj
+0 -15 Td
+(6. Admin page opens) Tj
+0 -15 Td
+(7. Mobile layout looks acceptable) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(4. STEP 2: BUILD THE WEBSITE FOR PRODUCTION) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(Still inside the project folder, run:) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(    npm run build) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(Why this matters:) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(- it checks whether the project can compile for production) Tj
+0 -15 Td
+(- it catches many Next.js and TypeScript issues before deployment) Tj
+0 -15 Td
+(- Vercel will run a production build too, so this is a useful local check) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(If the build finishes without errors, continue.) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(5. STEP 3: CREATE OR CONFIRM YOUR LOCAL ENVIRONMENT FILE) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(Create a file named:) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(    .env.local) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(Use this example:) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+() Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Length 1878 >>
+stream
+BT
+/F1 11 Tf
+54 738 Td
+(    NEXT_PUBLIC_SITE_URL=http://localhost:3000) Tj
+0 -15 Td
+(    ADMIN_PASSWORD=change-this-password) Tj
+0 -15 Td
+(    WHATSAPP_ACCESS_TOKEN=) Tj
+0 -15 Td
+(    WHATSAPP_PHONE_NUMBER_ID=) Tj
+0 -15 Td
+(    WHATSAPP_APPOINTMENT_TEMPLATE_NAME=appointment_confirmation) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(What each variable means:) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(- NEXT_PUBLIC_SITE_URL: base URL of the website) Tj
+0 -15 Td
+(- ADMIN_PASSWORD: protects admin save requests) Tj
+0 -15 Td
+(- WHATSAPP_ACCESS_TOKEN: Meta WhatsApp API access token) Tj
+0 -15 Td
+(- WHATSAPP_PHONE_NUMBER_ID: WhatsApp Cloud API phone number ID) Tj
+0 -15 Td
+(- WHATSAPP_APPOINTMENT_TEMPLATE_NAME: template used for appointment messages) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(Important note:) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(- if the WhatsApp API values are empty, the website still works) Tj
+0 -15 Td
+(- the site will continue using normal WhatsApp chat links) Tj
+0 -15 Td
+(- ADMIN_PASSWORD should be changed before going live) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(After creating or editing .env.local, restart the local server if it is already running.) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(6. STEP 4: PUT THE PROJECT ON GITHUB) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(You need the code on GitHub before Vercel can deploy it easily.) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(OPTION A: STANDARD GITHUB CLI FLOW) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(If gh is installed and logged in:) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(    cd "E:\\Zain Hospital Website") Tj
+0 -15 Td
+(    gh auth login) Tj
+0 -15 Td
+(    gh repo create zain-hospital-website --public --source . --remote origin --push) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(That command:) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(- creates the GitHub repository) Tj
+0 -15 Td
+(- connects it as origin) Tj
+0 -15 Td
+(- pushes your local main branch) Tj
+0 -15 Td
+() Tj
+ET
+endstream
+endobj
+6 0 obj
+<< /Length 1647 >>
+stream
+BT
+/F1 11 Tf
+54 738 Td
+(OPTION B: MANUAL GITHUB WEBSITE FLOW) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(If you prefer the browser:) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(1. Go to GitHub) Tj
+0 -15 Td
+(2. Create a new repository) Tj
+0 -15 Td
+(3. Use the name zain-hospital-website) Tj
+0 -15 Td
+(4. Keep it empty) Tj
+0 -15 Td
+(5. Do not add a README) Tj
+0 -15 Td
+(6. Do not add a .gitignore) Tj
+0 -15 Td
+(7. Do not add a license) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(Then connect the project from PowerShell:) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(    cd "E:\\Zain Hospital Website") Tj
+0 -15 Td
+(    git remote add origin https://github.com/YOUR-USERNAME/zain-hospital-website.git) Tj
+0 -15 Td
+(    git push -u origin main) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(OPTION C: COMMANDS THAT WORK WITH THE PORTABLE TOOLS ALREADY IN THIS FOLDER) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(If your normal git or gh commands are unavailable, use these:) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(    cd "E:\\Zain Hospital Website") Tj
+0 -15 Td
+(    .\\.codex-tools\\gh\\bin\\gh.exe auth login) Tj
+0 -15 Td
+(    .\\.codex-tools\\gh\\bin\\gh.exe repo create zain-hospital-website --public --source . ) Tj
+0 -15 Td
+(    --remote origin --push) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(If you only need Git commands:) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(    .\\.codex-tools\\git\\cmd\\git.exe status) Tj
+0 -15 Td
+(    .\\.codex-tools\\git\\cmd\\git.exe remote -v) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(7. STEP 5: VERIFY GITHUB UPLOAD) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(After pushing, open your GitHub repository and confirm:) Tj
+0 -15 Td
+() Tj
+ET
+endstream
+endobj
+7 0 obj
+<< /Length 1531 >>
+stream
+BT
+/F1 11 Tf
+54 738 Td
+(1. The repository exists) Tj
+0 -15 Td
+(2. The main branch is visible) Tj
+0 -15 Td
+(3. Files such as package.json, src, and public are present) Tj
+0 -15 Td
+(4. The latest commit is visible) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(You should now have a repository URL like:) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(    https://github.com/YOUR-USERNAME/zain-hospital-website) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(8. STEP 6: IMPORT THE PROJECT INTO VERCEL) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(Go to Vercel and sign in.) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(Recommended:) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(- sign in with the same GitHub account that owns the repository) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(Then:) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(1. Click Add New) Tj
+0 -15 Td
+(2. Click Project) Tj
+0 -15 Td
+(3. Choose zain-hospital-website) Tj
+0 -15 Td
+(4. Click Import) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(Vercel should detect the project as Next.js automatically.) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(9. STEP 7: CHECK VERCEL PROJECT SETTINGS) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(In most cases, keep the defaults:) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(- Framework Preset: Next.js) Tj
+0 -15 Td
+(- Root Directory: project root) Tj
+0 -15 Td
+(- Build Command: default) Tj
+0 -15 Td
+(- Install Command: default) Tj
+0 -15 Td
+(- Output Directory: default) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(Only change these if you intentionally customized the project.) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(10. STEP 8: ADD ENVIRONMENT VARIABLES IN VERCEL) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+() Tj
+ET
+endstream
+endobj
+8 0 obj
+<< /Length 1764 >>
+stream
+BT
+/F1 11 Tf
+54 738 Td
+(Before the first live deploy, add these variables in Vercel Project Settings:) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(    NEXT_PUBLIC_SITE_URL=https://your-project-name.vercel.app) Tj
+0 -15 Td
+(    ADMIN_PASSWORD=your-secure-password) Tj
+0 -15 Td
+(    WHATSAPP_ACCESS_TOKEN=) Tj
+0 -15 Td
+(    WHATSAPP_PHONE_NUMBER_ID=) Tj
+0 -15 Td
+(    WHATSAPP_APPOINTMENT_TEMPLATE_NAME=appointment_confirmation) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(Detailed guidance:) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(- set NEXT_PUBLIC_SITE_URL to the Vercel URL first) Tj
+0 -15 Td
+(- later, replace it with your real custom domain if you connect one) Tj
+0 -15 Td
+(- set a strong ADMIN_PASSWORD) Tj
+0 -15 Td
+(- leave the WhatsApp API variables blank if Meta API is not ready yet) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(If you later connect a custom domain such as https://www.zaingeneralhospital.com, update) Tj
+0 -15 Td
+(NEXT_PUBLIC_SITE_URL to that domain.) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(11. STEP 9: DEPLOY THE WEBSITE) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(Inside Vercel, click Deploy.) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(What happens during deployment:) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(1. Vercel downloads your GitHub repository) Tj
+0 -15 Td
+(2. Vercel installs dependencies) Tj
+0 -15 Td
+(3. Vercel runs the Next.js production build) Tj
+0 -15 Td
+(4. Vercel publishes the app) Tj
+0 -15 Td
+(5. Vercel gives you a live URL) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(Example:) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(    https://zain-hospital-website.vercel.app) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(12. STEP 10: TEST THE LIVE WEBSITE CAREFULLY) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(After deployment, open the live URL and check:) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(1. Homepage loads) Tj
+ET
+endstream
+endobj
+9 0 obj
+<< /Length 1583 >>
+stream
+BT
+/F1 11 Tf
+54 738 Td
+(2. English version works) Tj
+0 -15 Td
+(3. Urdu version works) Tj
+0 -15 Td
+(4. Doctors page works) Tj
+0 -15 Td
+(5. Departments page works) Tj
+0 -15 Td
+(6. Contact page works) Tj
+0 -15 Td
+(7. Appointment page works) Tj
+0 -15 Td
+(8. WhatsApp button opens correctly) Tj
+0 -15 Td
+(9. Forms submit without obvious errors) Tj
+0 -15 Td
+(10. Layout works on mobile and desktop) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(Also test:) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(- browser refresh on internal pages) Tj
+0 -15 Td
+(- SEO pages such as /robots.txt and /sitemap.xml) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(13. STEP 11: USE THE ADMIN PANEL THE CORRECT WAY) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(The admin panel exists at:) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(    http://localhost:3000/admin) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(Important deployment detail:) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(- this admin panel saves content to a local JSON file) Tj
+0 -15 Td
+(- it is not a full live cloud CMS) Tj
+0 -15 Td
+(- for a Vercel deployment, the correct workflow is still local edit -> commit -> push ->) Tj
+0 -15 Td
+(  redeploy) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(The saved file is:) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(    src/data/content-overrides.json) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(Recommended admin workflow:) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(1. Run the website locally) Tj
+0 -15 Td
+(2. Open /admin) Tj
+0 -15 Td
+(3. Make content changes) Tj
+0 -15 Td
+(4. Click Save content) Tj
+0 -15 Td
+(5. Confirm src/data/content-overrides.json changed) Tj
+0 -15 Td
+(6. Commit the changes) Tj
+ET
+endstream
+endobj
+10 0 obj
+<< /Length 1571 >>
+stream
+BT
+/F1 11 Tf
+54 738 Td
+(7. Push to GitHub) Tj
+0 -15 Td
+(8. Wait for Vercel to redeploy automatically) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(This is the correct beginner workflow for the current version of the project.) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(14. STEP 12: UPDATE THE LIVE WEBSITE LATER) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(Whenever you change content, design, or code:) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(    cd "E:\\Zain Hospital Website") Tj
+0 -15 Td
+(    git add .) Tj
+0 -15 Td
+(    git commit -m "Update hospital website") Tj
+0 -15 Td
+(    git push) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(If your standard Git commands do not work, use:) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(    .\\.codex-tools\\git\\cmd\\git.exe add .) Tj
+0 -15 Td
+(    .\\.codex-tools\\git\\cmd\\git.exe commit -m "Update hospital website") Tj
+0 -15 Td
+(    .\\.codex-tools\\git\\cmd\\git.exe push) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(After pushing:) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(- GitHub stores the new code) Tj
+0 -15 Td
+(- Vercel detects the new commit) Tj
+0 -15 Td
+(- Vercel rebuilds the website) Tj
+0 -15 Td
+(- the live site updates automatically) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(15. STEP 13: CONNECT A CUSTOM DOMAIN) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(If you want your own hospital domain:) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(1. Open your Vercel project) Tj
+0 -15 Td
+(2. Go to Settings) Tj
+0 -15 Td
+(3. Go to Domains) Tj
+0 -15 Td
+(4. Add your domain) Tj
+0 -15 Td
+(5. Update DNS records at your domain registrar) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(Examples:) Tj
+0 -15 Td
+() Tj
+ET
+endstream
+endobj
+11 0 obj
+<< /Length 1657 >>
+stream
+BT
+/F1 11 Tf
+54 738 Td
+() Tj
+0 -15 Td
+(    www.zaingeneralhospital.com) Tj
+0 -15 Td
+(    zaingeneralhospital.com) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(After the domain is active:) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(1. update NEXT_PUBLIC_SITE_URL in Vercel) Tj
+0 -15 Td
+(2. redeploy the project) Tj
+0 -15 Td
+(3. test the live domain again) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(16. STEP 14: LAUNCH CHECKLIST) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(Before making the site public, confirm all of these:) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(1. Hospital name is correct everywhere) Tj
+0 -15 Td
+(2. Phone number is correct everywhere) Tj
+0 -15 Td
+(3. WhatsApp number is correct everywhere) Tj
+0 -15 Td
+(4. Address is correct) Tj
+0 -15 Td
+(5. Urdu text has been reviewed by your team) Tj
+0 -15 Td
+(6. Doctors are correct) Tj
+0 -15 Td
+(7. Departments are correct) Tj
+0 -15 Td
+(8. Services are correct) Tj
+0 -15 Td
+(9. Insurance information is correct) Tj
+0 -15 Td
+(10. Contact form works) Tj
+0 -15 Td
+(11. Appointment form works) Tj
+0 -15 Td
+(12. Admin password is set) Tj
+0 -15 Td
+(13. Vercel environment variables are saved) Tj
+0 -15 Td
+(14. Mobile layout looks good) Tj
+0 -15 Td
+(15. Desktop layout looks good) Tj
+0 -15 Td
+(16. Someone trusted has GitHub and Vercel account recovery access) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(17. STEP 15: TROUBLESHOOTING) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(GITHUB REPO CREATION FAILS) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(Check:) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(- you are logged into GitHub CLI) Tj
+0 -15 Td
+(- the repository name is not already used on your account) Tj
+0 -15 Td
+(- your internet connection is working) Tj
+0 -15 Td
+() Tj
+ET
+endstream
+endobj
+12 0 obj
+<< /Length 1384 >>
+stream
+BT
+/F1 11 Tf
+54 738 Td
+(Helpful commands:) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(    gh auth status) Tj
+0 -15 Td
+(    git remote -v) Tj
+0 -15 Td
+(    git status) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(Portable equivalents:) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(    .\\.codex-tools\\gh\\bin\\gh.exe auth status) Tj
+0 -15 Td
+(    .\\.codex-tools\\git\\cmd\\git.exe remote -v) Tj
+0 -15 Td
+(    .\\.codex-tools\\git\\cmd\\git.exe status) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(VERCEL BUILD FAILS) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(Check:) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(- npm run build locally) Tj
+0 -15 Td
+(- environment variables in Vercel) Tj
+0 -15 Td
+(- no important files are missing from GitHub) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(ADMIN CHANGES WORK LOCALLY BUT NOT ON THE LIVE WEBSITE) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(That usually means you forgot one of these steps:) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(1. save in /admin) Tj
+0 -15 Td
+(2. commit the updated JSON file) Tj
+0 -15 Td
+(3. push to GitHub) Tj
+0 -15 Td
+(4. wait for Vercel redeploy) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(WHATSAPP AUTOMATION DOES NOT SEND TEMPLATE MESSAGES) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(Check:) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(- WHATSAPP_ACCESS_TOKEN) Tj
+0 -15 Td
+(- WHATSAPP_PHONE_NUMBER_ID) Tj
+0 -15 Td
+(- template name) Tj
+0 -15 Td
+(- Meta WhatsApp API setup) Tj
+0 -15 Td
+() Tj
+ET
+endstream
+endobj
+13 0 obj
+<< /Length 1423 >>
+stream
+BT
+/F1 11 Tf
+54 738 Td
+(The normal WhatsApp click-to-chat link can still work even if the API is not configured.) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(18. EXACT COMMAND SUMMARY) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(LOCAL CHECK) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+() Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(    cd "E:\\Zain Hospital Website") Tj
+0 -15 Td
+(    npm install) Tj
+0 -15 Td
+(    npm run dev) Tj
+0 -15 Td
+(    npm run build) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(GITHUB WITH STANDARD TOOLS) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+() Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(    cd "E:\\Zain Hospital Website") Tj
+0 -15 Td
+(    gh auth login) Tj
+0 -15 Td
+(    gh repo create zain-hospital-website --public --source . --remote origin --push) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(GITHUB WITH THE PORTABLE TOOLS IN THIS FOLDER) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+() Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(    cd "E:\\Zain Hospital Website") Tj
+0 -15 Td
+(    .\\.codex-tools\\gh\\bin\\gh.exe auth login) Tj
+0 -15 Td
+(    .\\.codex-tools\\gh\\bin\\gh.exe repo create zain-hospital-website --public --source . ) Tj
+0 -15 Td
+(    --remote origin --push) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(FUTURE UPDATES) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+() Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(    cd "E:\\Zain Hospital Website") Tj
+0 -15 Td
+(    git add .) Tj
+0 -15 Td
+(    git commit -m "Update website") Tj
+0 -15 Td
+(    git push) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(19. RELATED FILES) Tj
+ET
+endstream
+endobj
+14 0 obj
+<< /Length 818 >>
+stream
+BT
+/F1 11 Tf
+54 738 Td
+() Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(Useful project references:) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(- README.md) Tj
+0 -15 Td
+(- OWNER-MANUAL.md) Tj
+0 -15 Td
+(- .env.example) Tj
+0 -15 Td
+(- src/data/content-overrides.json) Tj
+0 -15 Td
+(- src/lib/site-content.ts) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(20. FINAL RECOMMENDATION) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(The easiest safe path is:) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(1. test locally) Tj
+0 -15 Td
+(2. push the code to GitHub) Tj
+0 -15 Td
+(3. import the repository into Vercel) Tj
+0 -15 Td
+(4. add environment variables) Tj
+0 -15 Td
+(5. deploy) Tj
+0 -15 Td
+(6. make future edits locally first) Tj
+0 -15 Td
+(7. push changes to GitHub so Vercel can redeploy) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(For this specific project, GitHub + Vercel is the best simple workflow.) Tj
+ET
+endstream
+endobj
+15 0 obj
+<< /Type /Pages /Count 13 /Kids [16 0 R 17 0 R 18 0 R 19 0 R 20 0 R 21 0 R 22 0 R 23 0 R 24 0 R 25 0 R 26 0 R 27 0 R 28 0 R] >>
+endobj
+16 0 obj
+<< /Type /Page /Parent 15 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R >> >> /Contents 2 0 R >>
+endobj
+17 0 obj
+<< /Type /Page /Parent 15 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R >> >> /Contents 3 0 R >>
+endobj
+18 0 obj
+<< /Type /Page /Parent 15 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R >> >> /Contents 4 0 R >>
+endobj
+19 0 obj
+<< /Type /Page /Parent 15 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R >> >> /Contents 5 0 R >>
+endobj
+20 0 obj
+<< /Type /Page /Parent 15 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R >> >> /Contents 6 0 R >>
+endobj
+21 0 obj
+<< /Type /Page /Parent 15 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R >> >> /Contents 7 0 R >>
+endobj
+22 0 obj
+<< /Type /Page /Parent 15 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R >> >> /Contents 8 0 R >>
+endobj
+23 0 obj
+<< /Type /Page /Parent 15 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R >> >> /Contents 9 0 R >>
+endobj
+24 0 obj
+<< /Type /Page /Parent 15 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R >> >> /Contents 10 0 R >>
+endobj
+25 0 obj
+<< /Type /Page /Parent 15 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R >> >> /Contents 11 0 R >>
+endobj
+26 0 obj
+<< /Type /Page /Parent 15 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R >> >> /Contents 12 0 R >>
+endobj
+27 0 obj
+<< /Type /Page /Parent 15 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R >> >> /Contents 13 0 R >>
+endobj
+28 0 obj
+<< /Type /Page /Parent 15 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R >> >> /Contents 14 0 R >>
+endobj
+29 0 obj
+<< /Type /Catalog /Pages 15 0 R >>
+endobj
+xref
+0 30
+0000000000 65535 f 
+0000000015 00000 n 
+0000000085 00000 n 
+0000001737 00000 n 
+0000003060 00000 n 
+0000004589 00000 n 
+0000006519 00000 n 
+0000008218 00000 n 
+0000009801 00000 n 
+0000011617 00000 n 
+0000013252 00000 n 
+0000014876 00000 n 
+0000016586 00000 n 
+0000018023 00000 n 
+0000019499 00000 n 
+0000020369 00000 n 
+0000020513 00000 n 
+0000020641 00000 n 
+0000020769 00000 n 
+0000020897 00000 n 
+0000021025 00000 n 
+0000021153 00000 n 
+0000021281 00000 n 
+0000021409 00000 n 
+0000021537 00000 n 
+0000021666 00000 n 
+0000021795 00000 n 
+0000021924 00000 n 
+0000022053 00000 n 
+0000022182 00000 n 
+trailer
+<< /Size 30 /Root 29 0 R >>
+startxref
+22233
+%%EOF

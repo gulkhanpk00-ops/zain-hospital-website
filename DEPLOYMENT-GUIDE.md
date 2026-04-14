@@ -1,15 +1,6 @@
-# Beginner Deployment Guide
+# Zain Hospital Website Deployment Guide
 
-This guide shows how to take **Zain General And Surgical Hospital Battagram** from your computer to a live public website.
-
-## Before you start
-
-You need:
-
-1. A GitHub account
-2. A Vercel account
-3. Node.js installed
-4. Git installed, or GitHub Desktop if you prefer buttons instead of terminal commands
+This guide shows how to take **Zain General And Surgical Hospital Battagram** from the local folder on your computer to a live public website.
 
 Project folder:
 
@@ -17,272 +8,122 @@ Project folder:
 E:\Zain Hospital Website
 ```
 
-## Part 1: Test the website locally
+This project is a Next.js website with:
 
-Open a terminal in the project folder and run:
+- English and Urdu pages
+- appointment and contact forms
+- WhatsApp click-to-chat support
+- a local admin panel for editing hospital content
+- GitHub + Vercel deployment workflow
+
+## 1. What you need before deployment
+
+Prepare these first:
+
+1. A GitHub account
+2. A Vercel account
+3. Node.js installed
+4. Internet access
+5. Access to the project folder:
+
+```text
+E:\Zain Hospital Website
+```
+
+Recommended:
+
+- sign in to Vercel with GitHub so importing the repository is easier
+- keep a secure password ready for `ADMIN_PASSWORD`
+- decide whether you want to use the free Vercel domain first or your own custom domain
+
+## 2. What is already ready in this project
+
+The website already includes:
+
+- production-ready Next.js app structure
+- sitemap and robots generation
+- admin editing panel
+- deployment documentation
+- environment variable template in `.env.example`
+
+Before deployment, confirm the hospital content is correct:
+
+- hospital name
+- phone number
+- WhatsApp number
+- address
+- doctors
+- departments
+- services
+- Urdu text
+
+## 3. Step 1: Test the website locally
+
+Open PowerShell and move into the project folder:
+
+```powershell
+cd "E:\Zain Hospital Website"
+```
+
+Install packages:
 
 ```powershell
 npm install
+```
+
+Start the local development server:
+
+```powershell
 npm run dev
 ```
 
-Open:
+Open the website in your browser:
 
 ```text
 http://localhost:3000
 ```
 
-If the site looks good, continue.
+Also check:
 
-## Part 2: Put the project on GitHub
+- `http://localhost:3000/en`
+- `http://localhost:3000/ur`
+- `http://localhost:3000/admin`
 
-### Step 1: Create a new empty repository on GitHub
+What to verify before going further:
 
-Go to GitHub and create a new repository.
+1. Homepage opens correctly
+2. English and Urdu pages load
+3. Doctors and departments look correct
+4. Contact page opens
+5. Appointment page opens
+6. Admin page opens
+7. Mobile layout looks acceptable
 
-Important:
+## 4. Step 2: Build the website for production
 
-- do **not** add a README
-- do **not** add a `.gitignore`
-- do **not** add a license
-
-Make it empty first.
-
-Example repository name:
-
-```text
-zain-hospital-website
-```
-
-### Step 2: Open terminal in the project folder
+Still inside the project folder, run:
 
 ```powershell
-cd "E:\Zain Hospital Website"
+npm run build
 ```
 
-### Step 3: Initialize Git
+Why this matters:
 
-If Git is not already initialized:
+- it checks whether the project can compile for production
+- it catches many Next.js and TypeScript issues before deployment
+- Vercel will run a production build too, so this is a useful local check
 
-```powershell
-git init -b main
-```
+If the build finishes without errors, continue.
 
-### Step 4: Add files and commit
+## 5. Step 3: Create or confirm your local environment file
 
-```powershell
-git add .
-git commit -m "Initial hospital website"
-```
-
-### Step 5: Connect your GitHub repository
-
-Replace `YOUR-USERNAME` and repository name:
-
-```powershell
-git remote add origin https://github.com/YOUR-USERNAME/zain-hospital-website.git
-```
-
-Check remote:
-
-```powershell
-git remote -v
-```
-
-### Step 6: Push to GitHub
-
-```powershell
-git push -u origin main
-```
-
-After this, refresh GitHub. Your code should be visible online.
-
-## Part 3: Deploy on Vercel
-
-### Step 1: Sign in to Vercel
-
-Go to Vercel and sign in.
-
-The easiest path is to sign in with GitHub.
-
-### Step 2: Import your GitHub repository
-
-In Vercel:
-
-1. Click `Add New`
-2. Click `Project`
-3. Choose your GitHub repository
-4. Click `Import`
-
-### Step 3: Framework settings
-
-Vercel should detect Next.js automatically.
-
-Usually you do not need to change:
-
-- Framework Preset: `Next.js`
-- Build Command: default
-- Output settings: default
-
-### Step 4: Add environment variables
-
-In the Vercel project settings, add these:
-
-```text
-NEXT_PUBLIC_SITE_URL=https://your-project-name.vercel.app
-ADMIN_PASSWORD=your-secure-password
-WHATSAPP_ACCESS_TOKEN=your_meta_access_token
-WHATSAPP_PHONE_NUMBER_ID=your_meta_phone_number_id
-WHATSAPP_APPOINTMENT_TEMPLATE_NAME=appointment_confirmation
-```
-
-If you do not have Meta WhatsApp API set up yet, you can leave the WhatsApp API variables empty for now. The site will still work with normal WhatsApp chat links.
-
-### Step 5: Deploy
-
-Click `Deploy`.
-
-When deployment finishes, Vercel gives you a live URL like:
-
-```text
-https://your-project-name.vercel.app
-```
-
-That URL is your live website.
-
-## Part 4: Update the site after it is live
-
-Every time you want to update the live site:
-
-```powershell
-cd "E:\Zain Hospital Website"
-git add .
-git commit -m "Update website"
-git push
-```
-
-Vercel will automatically build and deploy the new version.
-
-## Part 4A: How to use the admin panel properly
-
-The website now includes an admin page:
-
-```text
-http://localhost:3000/admin
-```
-
-This page lets you:
-
-1. Change hospital preferences
-2. Add new doctors
-3. Edit or delete doctors
-4. Add new departments
-5. Edit services
-6. Update public-facing hospital content
-
-### Important beginner note
-
-On Vercel, this website is deployed as a serverless app. That means saving files directly on the live server is not the right long-term way to manage hospital data.
-
-So the recommended beginner workflow is:
-
-1. Run the website on your computer
-2. Open `/admin`
-3. Make your content changes
-4. Click `Save content`
-5. Confirm that `src/data/content-overrides.json` was updated
-6. Commit the change
-7. Push to GitHub
-8. Let Vercel redeploy automatically
-
-This gives you a free and simple admin workflow without needing a database yet.
-
-### Exact admin update workflow
-
-```powershell
-cd "E:\Zain Hospital Website"
-npm run dev
-```
-
-Then open:
-
-```text
-http://localhost:3000/admin
-```
-
-After editing and saving:
-
-```powershell
-git add .
-git commit -m "Update doctors and hospital content"
-git push
-```
-
-After the push finishes, Vercel will publish the new version automatically.
-
-### When you will need something more advanced
-
-This admin panel is great for:
-
-- small hospital teams
-- doctor/profile updates
-- services and department changes
-- hospital contact detail changes
-
-Later, if you want live online multi-user admin editing without Git commits, you should move to a real CMS or database such as:
-
-- Sanity
-- Strapi
-- Supabase
-- Firebase
-- PostgreSQL with a custom admin dashboard
-
-## Part 5: If you want a custom domain
-
-You can later connect your own hospital domain in Vercel, for example:
-
-```text
-www.zaingeneralhospital.com
-```
-
-Inside Vercel:
-
-1. Open your project
-2. Go to `Settings`
-3. Go to `Domains`
-4. Add your domain
-5. Update DNS records where your domain is registered
-
-## Part 6: Free resources and important note
-
-Useful free starting tools:
-
-- GitHub Free for storing the code
-- Vercel for deployment
-- WhatsApp click-to-chat links even before Meta API is configured
-
-Important note:
-
-- GitHub Free is a free plan for individuals.
-- Vercel has a free Hobby tier, but you should review its current terms and limits before using it for an official hospital/business website.
-
-For a real hospital production deployment, always review:
-
-- platform limits
-- business/commercial usage terms
-- backup/ownership access
-- domain ownership
-- who controls the GitHub and Vercel accounts
-
-## Part 7: Local environment file
-
-For local development, create:
+Create a file named:
 
 ```text
 .env.local
 ```
 
-Example:
+Use this example:
 
 ```env
 NEXT_PUBLIC_SITE_URL=http://localhost:3000
@@ -292,42 +133,395 @@ WHATSAPP_PHONE_NUMBER_ID=
 WHATSAPP_APPOINTMENT_TEMPLATE_NAME=appointment_confirmation
 ```
 
-## Part 8: Recommended launch checklist
+What each variable means:
 
-Before making the website public, confirm:
+- `NEXT_PUBLIC_SITE_URL`: base URL of the website
+- `ADMIN_PASSWORD`: protects admin save requests
+- `WHATSAPP_ACCESS_TOKEN`: Meta WhatsApp API access token
+- `WHATSAPP_PHONE_NUMBER_ID`: WhatsApp Cloud API phone number ID
+- `WHATSAPP_APPOINTMENT_TEMPLATE_NAME`: template used for appointment messages
+
+Important note:
+
+- if the WhatsApp API values are empty, the website still works
+- the site will continue using normal WhatsApp chat links
+- `ADMIN_PASSWORD` should be changed before going live
+
+After creating or editing `.env.local`, restart the local server if it is already running.
+
+## 6. Step 4: Put the project on GitHub
+
+You need the code on GitHub before Vercel can deploy it easily.
+
+### Option A: Standard GitHub CLI flow
+
+If `gh` is installed and logged in:
+
+```powershell
+cd "E:\Zain Hospital Website"
+gh auth login
+gh repo create zain-hospital-website --public --source . --remote origin --push
+```
+
+That command:
+
+- creates the GitHub repository
+- connects it as `origin`
+- pushes your local `main` branch
+
+### Option B: Manual GitHub website flow
+
+If you prefer the browser:
+
+1. Go to GitHub
+2. Create a new repository
+3. Use the name `zain-hospital-website`
+4. Keep it empty
+5. Do not add a README
+6. Do not add a `.gitignore`
+7. Do not add a license
+
+Then connect the project from PowerShell:
+
+```powershell
+cd "E:\Zain Hospital Website"
+git remote add origin https://github.com/YOUR-USERNAME/zain-hospital-website.git
+git push -u origin main
+```
+
+### Option C: Commands that work with the portable tools already in this folder
+
+If your normal `git` or `gh` commands are unavailable, use these:
+
+```powershell
+cd "E:\Zain Hospital Website"
+.\.codex-tools\gh\bin\gh.exe auth login
+.\.codex-tools\gh\bin\gh.exe repo create zain-hospital-website --public --source . --remote origin --push
+```
+
+If you only need Git commands:
+
+```powershell
+.\.codex-tools\git\cmd\git.exe status
+.\.codex-tools\git\cmd\git.exe remote -v
+```
+
+## 7. Step 5: Verify GitHub upload
+
+After pushing, open your GitHub repository and confirm:
+
+1. The repository exists
+2. The `main` branch is visible
+3. Files such as `package.json`, `src`, and `public` are present
+4. The latest commit is visible
+
+You should now have a repository URL like:
+
+```text
+https://github.com/YOUR-USERNAME/zain-hospital-website
+```
+
+## 8. Step 6: Import the project into Vercel
+
+Go to [Vercel](https://vercel.com/) and sign in.
+
+Recommended:
+
+- sign in with the same GitHub account that owns the repository
+
+Then:
+
+1. Click `Add New`
+2. Click `Project`
+3. Choose `zain-hospital-website`
+4. Click `Import`
+
+Vercel should detect the project as Next.js automatically.
+
+## 9. Step 7: Check Vercel project settings
+
+In most cases, keep the defaults:
+
+- Framework Preset: `Next.js`
+- Root Directory: project root
+- Build Command: default
+- Install Command: default
+- Output Directory: default
+
+Only change these if you intentionally customized the project.
+
+## 10. Step 8: Add environment variables in Vercel
+
+Before the first live deploy, add these variables in Vercel Project Settings:
+
+```text
+NEXT_PUBLIC_SITE_URL=https://your-project-name.vercel.app
+ADMIN_PASSWORD=your-secure-password
+WHATSAPP_ACCESS_TOKEN=
+WHATSAPP_PHONE_NUMBER_ID=
+WHATSAPP_APPOINTMENT_TEMPLATE_NAME=appointment_confirmation
+```
+
+Detailed guidance:
+
+- set `NEXT_PUBLIC_SITE_URL` to the Vercel URL first
+- later, replace it with your real custom domain if you connect one
+- set a strong `ADMIN_PASSWORD`
+- leave the WhatsApp API variables blank if Meta API is not ready yet
+
+If you later connect a custom domain such as `https://www.zaingeneralhospital.com`, update `NEXT_PUBLIC_SITE_URL` to that domain.
+
+## 11. Step 9: Deploy the website
+
+Inside Vercel, click `Deploy`.
+
+What happens during deployment:
+
+1. Vercel downloads your GitHub repository
+2. Vercel installs dependencies
+3. Vercel runs the Next.js production build
+4. Vercel publishes the app
+5. Vercel gives you a live URL
+
+Example:
+
+```text
+https://zain-hospital-website.vercel.app
+```
+
+## 12. Step 10: Test the live website carefully
+
+After deployment, open the live URL and check:
+
+1. Homepage loads
+2. English version works
+3. Urdu version works
+4. Doctors page works
+5. Departments page works
+6. Contact page works
+7. Appointment page works
+8. WhatsApp button opens correctly
+9. Forms submit without obvious errors
+10. Layout works on mobile and desktop
+
+Also test:
+
+- browser refresh on internal pages
+- SEO pages such as `/robots.txt` and `/sitemap.xml`
+
+## 13. Step 11: Use the admin panel the correct way
+
+The admin panel exists at:
+
+```text
+http://localhost:3000/admin
+```
+
+Important deployment detail:
+
+- this admin panel saves content to a local JSON file
+- it is not a full live cloud CMS
+- for a Vercel deployment, the correct workflow is still local edit -> commit -> push -> redeploy
+
+The saved file is:
+
+```text
+src/data/content-overrides.json
+```
+
+Recommended admin workflow:
+
+1. Run the website locally
+2. Open `/admin`
+3. Make content changes
+4. Click `Save content`
+5. Confirm `src/data/content-overrides.json` changed
+6. Commit the changes
+7. Push to GitHub
+8. Wait for Vercel to redeploy automatically
+
+This is the correct beginner workflow for the current version of the project.
+
+## 14. Step 12: Update the live website later
+
+Whenever you change content, design, or code:
+
+```powershell
+cd "E:\Zain Hospital Website"
+git add .
+git commit -m "Update hospital website"
+git push
+```
+
+If your standard Git commands do not work, use:
+
+```powershell
+.\.codex-tools\git\cmd\git.exe add .
+.\.codex-tools\git\cmd\git.exe commit -m "Update hospital website"
+.\.codex-tools\git\cmd\git.exe push
+```
+
+After pushing:
+
+- GitHub stores the new code
+- Vercel detects the new commit
+- Vercel rebuilds the website
+- the live site updates automatically
+
+## 15. Step 13: Connect a custom domain
+
+If you want your own hospital domain:
+
+1. Open your Vercel project
+2. Go to `Settings`
+3. Go to `Domains`
+4. Add your domain
+5. Update DNS records at your domain registrar
+
+Examples:
+
+```text
+www.zaingeneralhospital.com
+zaingeneralhospital.com
+```
+
+After the domain is active:
+
+1. update `NEXT_PUBLIC_SITE_URL` in Vercel
+2. redeploy the project
+3. test the live domain again
+
+## 16. Step 14: Launch checklist
+
+Before making the site public, confirm all of these:
 
 1. Hospital name is correct everywhere
 2. Phone number is correct everywhere
-3. WhatsApp number opens the correct chat
+3. WhatsApp number is correct everywhere
 4. Address is correct
-5. Urdu text is reviewed by your team
-6. Doctor names and departments are updated
-7. Admin password is set
-8. Insurance list is updated
-9. Real photos/logo are added if available
-10. Contact and appointment forms are tested
-11. Vercel environment variables are saved
-12. Live URL opens on mobile and desktop
+5. Urdu text has been reviewed by your team
+6. Doctors are correct
+7. Departments are correct
+8. Services are correct
+9. Insurance information is correct
+10. Contact form works
+11. Appointment form works
+12. Admin password is set
+13. Vercel environment variables are saved
+14. Mobile layout looks good
+15. Desktop layout looks good
+16. Someone trusted has GitHub and Vercel account recovery access
 
-## Part 9: Exact command summary
+## 17. Step 15: Troubleshooting
+
+### GitHub repo creation fails
+
+Check:
+
+- you are logged into GitHub CLI
+- the repository name is not already used on your account
+- your internet connection is working
+
+Helpful commands:
+
+```powershell
+gh auth status
+git remote -v
+git status
+```
+
+Portable equivalents:
+
+```powershell
+.\.codex-tools\gh\bin\gh.exe auth status
+.\.codex-tools\git\cmd\git.exe remote -v
+.\.codex-tools\git\cmd\git.exe status
+```
+
+### Vercel build fails
+
+Check:
+
+- `npm run build` locally
+- environment variables in Vercel
+- no important files are missing from GitHub
+
+### Admin changes work locally but not on the live website
+
+That usually means you forgot one of these steps:
+
+1. save in `/admin`
+2. commit the updated JSON file
+3. push to GitHub
+4. wait for Vercel redeploy
+
+### WhatsApp automation does not send template messages
+
+Check:
+
+- `WHATSAPP_ACCESS_TOKEN`
+- `WHATSAPP_PHONE_NUMBER_ID`
+- template name
+- Meta WhatsApp API setup
+
+The normal WhatsApp click-to-chat link can still work even if the API is not configured.
+
+## 18. Exact command summary
+
+### Local check
 
 ```powershell
 cd "E:\Zain Hospital Website"
 npm install
 npm run dev
-git init -b main
-git add .
-git commit -m "Initial hospital website"
-git remote add origin https://github.com/YOUR-USERNAME/zain-hospital-website.git
-git push -u origin main
+npm run build
 ```
 
-## Part 10: When you need help later
+### GitHub with standard tools
 
-Most future edits will happen in:
+```powershell
+cd "E:\Zain Hospital Website"
+gh auth login
+gh repo create zain-hospital-website --public --source . --remote origin --push
+```
 
-- `src/lib/site-content.ts` for phone, address, name, text, departments, and doctors
-- `src/data/content-overrides.json` for admin-saved content
-- `src/app/admin/page.tsx` for the admin route
-- `src/app/[locale]/page.tsx` for homepage layout
-- `src/app/globals.css` for colors and styling
+### GitHub with the portable tools in this folder
+
+```powershell
+cd "E:\Zain Hospital Website"
+.\.codex-tools\gh\bin\gh.exe auth login
+.\.codex-tools\gh\bin\gh.exe repo create zain-hospital-website --public --source . --remote origin --push
+```
+
+### Future updates
+
+```powershell
+cd "E:\Zain Hospital Website"
+git add .
+git commit -m "Update website"
+git push
+```
+
+## 19. Related files
+
+Useful project references:
+
+- `README.md`
+- `OWNER-MANUAL.md`
+- `.env.example`
+- `src/data/content-overrides.json`
+- `src/lib/site-content.ts`
+
+## 20. Final recommendation
+
+The easiest safe path is:
+
+1. test locally
+2. push the code to GitHub
+3. import the repository into Vercel
+4. add environment variables
+5. deploy
+6. make future edits locally first
+7. push changes to GitHub so Vercel can redeploy
+
+For this specific project, GitHub + Vercel is the best simple workflow.

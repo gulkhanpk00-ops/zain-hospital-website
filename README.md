@@ -78,6 +78,12 @@ From there, you can:
 - add, edit, or delete departments
 - add, edit, or delete doctors
 - add, edit, or delete services
+- add, edit, or delete insurance partners
+- add, edit, or delete blog posts
+- edit full blog article content
+- add, edit, or delete career openings
+- add, edit, or delete FAQs
+- add, edit, or delete testimonials
 
 When you click save, the data is stored in:
 
@@ -116,6 +122,7 @@ If these values are empty, the website still works. It will keep using normal Wh
 Read the full guide here:
 
 - [DEPLOYMENT-GUIDE.md](./DEPLOYMENT-GUIDE.md)
+- [DEPLOYMENT-GUIDE.pdf](./DEPLOYMENT-GUIDE.pdf)
 - [OWNER-MANUAL.md](./OWNER-MANUAL.md)
 
 That guide covers:
